@@ -28,7 +28,7 @@ The code is [TypeScript](https://www.typescriptlang.org), which is JavaScript wi
 
 ## Running it
 
-You need [Bun](https://bun.sh), a JavaScript runtime, at version 1.4.4 or later.
+You need [Bun](https://bun.sh), a JavaScript runtime, at version 1.4.5 or later.
 
 Install the dependencies:
 
